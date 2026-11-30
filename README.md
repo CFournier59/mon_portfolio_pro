@@ -51,6 +51,10 @@ Ajout du projet du dernier client - retouches sur le style du site
 
 ajout de notes personnelles
 
+### v1.2.2
+
+correction d'une faute de frappe
+
 ## Auteur
 
 Clément Fournier

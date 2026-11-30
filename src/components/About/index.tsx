@@ -16,7 +16,7 @@ const attributes = [
    },
    {
       logo: Palette,
-      title: 'Desing travaillé',
+      title: 'Design travaillé',
       description:
          'Je crée des interfaces utilisateur attrayantes avec une attention portée à chaque détail',
    },
