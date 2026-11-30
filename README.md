@@ -47,6 +47,10 @@ Mise à jour des tarifs et de la section projets.
 
 Ajout du projet du dernier client - retouches sur le style du site
 
+### v1.2.1 - 30/11/2026
+
+ajout de notes personnelles
+
 ## Auteur
 
 Clément Fournier
