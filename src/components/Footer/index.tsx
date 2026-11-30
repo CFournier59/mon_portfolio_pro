@@ -23,7 +23,7 @@ export default function Footer() {
                         <li>
                            <a
                               href="#home"
-                              className=" hover:text-white text-white/80 transition-colors"
+                              className=" hover:text-white text-white/80 transition-colors pushy"
                            >
                               Accueil
                            </a>
@@ -31,7 +31,7 @@ export default function Footer() {
                         <li>
                            <a
                               href="#about"
-                              className=" hover:text-white text-white/80 transition-colors"
+                              className=" hover:text-white text-white/80 transition-colors pushy"
                            >
                               À propos
                            </a>
@@ -40,7 +40,7 @@ export default function Footer() {
                         <li>
                            <a
                               href="#projects"
-                              className=" hover:text-white text-white/80 transition-colors"
+                              className=" hover:text-white text-white/80 transition-colors pushy"
                            >
                               Projets
                            </a>
@@ -48,7 +48,7 @@ export default function Footer() {
                         <li>
                            <a
                               href="#prices"
-                              className=" hover:text-white text-white/80 transition-colors"
+                              className=" hover:text-white text-white/80 transition-colors pushy"
                            >
                               Tarifs
                            </a>
@@ -56,7 +56,7 @@ export default function Footer() {
                         <li>
                            <a
                               href="#contact"
-                              className=" hover:text-white text-white/80 transition-colors"
+                              className=" hover:text-white text-white/80 transition-colors pushy"
                            >
                               Contact
                            </a>
@@ -71,7 +71,7 @@ export default function Footer() {
                            href="https://github.com/CFournier59"
                            target="_blank"
                            rel="noopener noreferrer"
-                           className="size-18 flex flex-col justify-center items-center gap-1 bg-white/60 text-dkblue hover:text-white hover:bg-dkblue rounded-full transition-colors shadow-lg"
+                           className="size-18 flex flex-col justify-center items-center gap-1 text-white glassy rounded-full pushy"
                         >
                            <Github size={20} />
                            <p className="text-xs ">Github</p>
@@ -80,7 +80,7 @@ export default function Footer() {
                            href="https://www.linkedin.com/in/clément-fournier-38757b2bb/"
                            target="_blank"
                            rel="noopener noreferrer"
-                           className="size-18 flex flex-col justify-center items-center gap-1 bg-white/60 text-dkblue hover:text-white hover:bg-dkblue rounded-full transition-colors shadow-lg"
+                           className="size-18 flex flex-col justify-center items-center gap-1 text-white glassy rounded-full pushy"
                         >
                            <Linkedin size={20} />
                            <p className="text-xs ">LinkedIn</p>

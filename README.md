@@ -2,7 +2,7 @@
 ![badgetypescript](https://forthebadge.com/api/badges/generate?panels=2&primaryLabel=language&secondaryLabel=typescript&primaryBGColor=%233584e4&primaryTextColor=%23FFFFFF&secondaryBGColor=%2331c4f3&secondaryTextColor=%23FFFFFF&primaryFontSize=12&primaryFontWeight=600&primaryLetterSpacing=2&primaryFontFamily=Roboto&primaryTextTransform=uppercase&secondaryFontSize=12&secondaryFontWeight=900&secondaryLetterSpacing=2&secondaryFontFamily=Montserrat&secondaryTextTransform=uppercase&primaryIcon=typescript&primaryIconColor=%23FFFFFF&primaryIconSize=16&primaryIconPosition=left)
 ![badgetailwindcss](https://forthebadge.com/api/badges/generate?panels=2&primaryLabel=Style&secondaryLabel=tailwind+css&primaryBGColor=%233584e4&primaryTextColor=%23FFFFFF&secondaryBGColor=%2331c4f3&secondaryTextColor=%23FFFFFF&primaryFontSize=12&primaryFontWeight=600&primaryLetterSpacing=2&primaryFontFamily=Roboto&primaryTextTransform=uppercase&secondaryFontSize=12&secondaryFontWeight=900&secondaryLetterSpacing=2&secondaryFontFamily=Montserrat&secondaryTextTransform=uppercase&primaryIcon=tailwindcss&primaryIconColor=%23FFFFFF&primaryIconSize=16&primaryIconPosition=left)
 
-# Mon_Portfolio_pro v1.1.0
+# Mon_Portfolio_pro v1.2.0
 
 Vous trouverez dans ce projet un aperçu de mes créations en matière de développement web. Projet réalisé avec le framework react + vite , template TypeScript.
 
@@ -42,6 +42,10 @@ Vous trouverez dans ce projet un aperçu de mes créations en matière de dével
 ### v1.1.0
 
 Mise à jour des tarifs et de la section projets.
+
+### v1.2.0 - 25/11/2026
+
+Ajout du projet du dernier client - retouches sur le style du site
 
 ## Auteur
 

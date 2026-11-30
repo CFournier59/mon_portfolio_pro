@@ -45,14 +45,17 @@ export default function Contact() {
    }
 
    return (
-      <section id="contact" className="gradient1 py-20 px-4 sm:px-6 lg:px-8">
+      <section
+         id="contact"
+         className="contact-gradient py-20 px-4 sm:px-6 lg:px-8"
+      >
          <div className="container mx-auto">
             <div className="max-w-6xl mx-auto">
                <div className="text-center mb-16">
-                  <h2 className="text-ltblue text-3xl sm:text-4xl mb-4">
+                  <h2 className="text-blue text-3xl sm:text-4xl mb-4">
                      Contactez-moi
                   </h2>
-                  <p className="text-lg text-white max-w-2xl mx-auto">
+                  <p className="text-lg text-dk-blue max-w-2xl mx-auto">
                      Vous avez un projet en tête ou souhaitez simplement dire
                      bonjour ? N'hésitez pas à me contacter !
                   </p>
@@ -60,15 +63,15 @@ export default function Contact() {
 
                <div className="grid md:grid-cols-2 gap-12">
                   <div>
-                     <h3 className="text-ltblue text-2xl mb-6">Coordonnées</h3>
+                     <h3 className="text-blue text-2xl mb-6">Coordonnées</h3>
                      <div className="space-y-6">
                         <div className="flex items-start gap-4">
                            <div className="p-3 bg-white rounded-full">
                               <Phone className="text-dkblue" size={24} />
                            </div>
                            <div>
-                              <h4 className="text-white mb-1">Téléphone</h4>
-                              <p className="text-white">0 777 120 444</p>
+                              <h4 className=" mb-1">Téléphone</h4>
+                              <p className="text-dkblue">0 777 120 444</p>
                            </div>
                         </div>
 
@@ -77,13 +80,13 @@ export default function Contact() {
                               <MapPin className="text-dkblue" size={24} />
                            </div>
                            <div>
-                              <h4 className="text-white mb-1">Réside à</h4>
-                              <p className="text-white">Vienne, Isère</p>
+                              <h4 className=" mb-1">Réside à</h4>
+                              <p className="text-dkblue">Vienne, Isère</p>
                            </div>
                         </div>
                      </div>
 
-                     <div className="mt-8 p-6 bg-white rounded-lg">
+                     <div className="mt-8 p-6 bg-white">
                         <h3 className="text-blue mb-2">
                            Donnez une vie digitale à vos idées !
                         </h3>
@@ -97,13 +100,13 @@ export default function Contact() {
                   </div>
 
                   <div>
-                     <h3 className="text-ltblue text-2xl mb-6">
+                     <h3 className="text-blue text-2xl mb-6">
                         Formulaire de contact
                      </h3>
 
                      <form
                         onSubmit={handleSubmit}
-                        className="space-y-6 bg-ltblue p-4 rounded-md"
+                        className="space-y-6 glassy p-4 rounded-md"
                      >
                         <div>
                            <label
@@ -164,7 +167,7 @@ export default function Contact() {
 
                         <button
                            type="submit"
-                           className="block mx-auto px-8 py-3 bg-white/60 text-dkblue  hover:text-white hover:bg-dkblue transition-colors rounded-full font-semibold shadow-lg"
+                           className="pushy block mx-auto px-8 py-3 bg-ltblue text-dkblue  hover:text-white hover:bg-dkblue transition-colors rounded-full font-semibold shadow-lg"
                         >
                            Envoyer
                         </button>

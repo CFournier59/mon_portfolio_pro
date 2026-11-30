@@ -12,11 +12,11 @@ export default function Intro() {
    return (
       <section
          id="home"
-         className="min-h-screen bg-cover bg-center bg-[url('/background.webp')] flex items-center justify-center pt-16 px-4 sm:px-6 lg:px-8 mt-8"
+         className="min-h-screen banniere flex items-center justify-center pt-16 px-4 sm:px-6 lg:px-8"
       >
          <div className="container mx-auto">
             <div className="max-w-4xl mx-auto text-center">
-               <h1 className="text-white text-4xl sm:text-5xl lg:text-6xl mb-6">
+               <h1 className="text-white mt-4 text-4xl sm:text-5xl lg:text-6xl mb-6">
                   Un projet, une idée ?<br />
                   On le{' '}
                   <span className="squarified text-6xl md:text-7xl lg:text-8xl">
@@ -35,13 +35,13 @@ export default function Intro() {
                <div className="flex flex-wrap items-center justify-center gap-4 mb-12">
                   <button
                      onClick={() => scrollToSection('projects')}
-                     className=" px-8 py-3 bg-white/60 text-dkblue  hover:text-white hover:bg-dkblue transition-colors rounded-full font-semibold shadow-lg"
+                     className="glassy px-8 py-3 text-white font-semibold rounded-full pushy cursor-pointer"
                   >
                      Voir mes projets
                   </button>
                   <button
                      onClick={() => scrollToSection('contact')}
-                     className=" px-8 py-3 bg-white/60 text-dkblue  hover:text-white hover:bg-dkblue transition-colors rounded-full font-semibold shadow-lg"
+                     className="glassy px-8 py-3 text-white font-semibold rounded-full pushy cursor-pointer"
                   >
                      Contactez-moi
                   </button>
@@ -52,7 +52,7 @@ export default function Intro() {
                      href="https://github.com/CFournier59"
                      target="_blank"
                      rel="noopener noreferrer"
-                     className="size-18 flex flex-col justify-center items-center gap-1 bg-white/60 text-dkblue hover:text-white hover:bg-dkblue rounded-full transition-colors shadow-lg"
+                     className="size-18 flex flex-col justify-center items-center gap-1 text-white glassy rounded-full pushy "
                   >
                      <Github size={24} />
                      <p className="text-xs ">Github</p>
@@ -61,7 +61,7 @@ export default function Intro() {
                      href="https://www.linkedin.com/in/clément-fournier-38757b2bb/"
                      target="_blank"
                      rel="noopener noreferrer"
-                     className="size-18 flex flex-col justify-center items-center gap-1 bg-white/60 text-dkblue hover:text-white hover:bg-dkblue rounded-full transition-colors shadow-lg"
+                     className="size-18 flex flex-col justify-center items-center gap-1 text-white glassy rounded-full pushy"
                   >
                      <Linkedin size={24} />
                      <p className="text-xs ">LinkedIn</p>
@@ -70,7 +70,7 @@ export default function Intro() {
 
                <button
                   onClick={() => scrollToSection('about')}
-                  className="mt-16 animate-bounce text-white cursor-pointer transition-colors"
+                  className="mt-4 animate-bounce text-white cursor-pointer transition-colors"
                   aria-label="Scroll down to about section"
                >
                   <ArrowDown size={38} />
